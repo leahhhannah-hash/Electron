@@ -21,7 +21,7 @@ app.on('ready', function(){
 });
 ipcMain.on('video:submit', (event, path)=>{
     ffmpeg.ffprobe(path, (err, metadata)=>{
-        console.log("Video duration is: ", metadata.format.duration);
+        console.log("Leah Martin's video duration is: ", metadata.format.duration);
         ipcRenderer.on('video:durationAnalyzed', (event, duration)=>{
         document.getElementById('results').textContent=`Video Duration: ${duration}`;
     });
