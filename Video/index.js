@@ -26,6 +26,6 @@ ipcMain.on('video:submit', (event, path)=>{
             return;
         }
         console.log("Leah Martin's Video was: ", metadata.format.duration);
-    
+        
     });
     });
